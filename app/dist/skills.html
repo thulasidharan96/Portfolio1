@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" class="bg-white text-black dark:bg-black dark:text-white">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Skills • Professional Portfolio" />
+    <meta property="og:title" content="Skills – Your Name" />
+    <meta property="og:description" content="A snapshot of tools and technologies I use." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="vite.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="vite.svg" />
+    <title>Skills • Professional Portfolio</title>
+    <script>
+      (() => {
+        try {
+          const theme = localStorage.getItem('theme');
+          if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/Portfolio1/assets/skills-BM-EnSVD.js"></script>
+    <link rel="modulepreload" crossorigin href="/Portfolio1/assets/style-BNUEQ8xG.js">
+    <link rel="stylesheet" crossorigin href="/Portfolio1/assets/style-BZw9P2qP.css">
+  </head>
+  <body>
+    <header class="sticky top-0 z-40 bg-white/70 dark:bg-black/50 backdrop-blur border-b border-black/5 dark:border-white/10">
+      <nav class="container-responsive h-16 flex items-center justify-between transition-all">
+        <a href="./" class="font-display text-lg font-bold">[YourName]</a>
+        <div class="hidden sm:flex items-center gap-6">
+          <a href="about.html" class="hover:opacity-80">About</a>
+          <a href="projects.html" class="hover:opacity-80">Projects</a>
+          <a href="skills.html" class="opacity-80">Skills</a>
+          <a href="contact.html" class="hover:opacity-80">Contact</a>
+        </div>
+        <button id="themeToggle" aria-label="Toggle theme" class="btn-secondary">Dark/Light</button>
+      </nav>
+    </header>
+
+    <main class="container-responsive py-16 space-y-12">
+      <section>
+        <h1 class="font-display text-4xl sm:text-5xl font-extrabold">Skills</h1>
+        <p class="mt-4 max-w-3xl opacity-80">A snapshot of tools and technologies I use.</p>
+      </section>
+
+      <section id="radials" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></section>
+    </main>
+
+    <footer class="border-t border-black/5 dark:border-white/10 py-10">
+      <div class="container-responsive flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm opacity-70">Built with ♥ by Your Name</p>
+        <div class="flex items-center gap-4 opacity-80">
+          <a href="#" aria-label="GitHub" class="hover:opacity-60">GitHub</a>
+          <a href="#" aria-label="LinkedIn" class="hover:opacity-60">LinkedIn</a>
+          <a href="mailto:you@example.com" aria-label="Email" class="hover:opacity-60">Email</a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
