@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" class="bg-white text-black dark:bg-black dark:text-white">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional Portfolio of a Full Stack, AI, and Cybersecurity Engineer" />
+    <meta name="author" content="Your Name" />
+    <meta property="og:title" content="Professional Portfolio – Your Name" />
+    <meta property="og:description" content="Full Stack Developer · AI Engineer · Cybersecurity Specialist" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="vite.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="vite.svg" />
+    <title>Home • Professional Portfolio</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Your Name",
+        "url": "https://thulasidharan96.github.io/Portfolio1/",
+        "jobTitle": "Full Stack Developer, AI Engineer, Cybersecurity Specialist",
+        "sameAs": [
+          "https://github.com/yourname",
+          "https://www.linkedin.com/in/yourname/"
+        ]
+      }
+    </script>
+    <script>
+      (() => {
+        try {
+          const theme = localStorage.getItem('theme');
+          if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="sticky top-0 z-40 bg-white/70 dark:bg-black/50 backdrop-blur border-b border-black/5 dark:border-white/10">
+      <nav class="container-responsive h-16 flex items-center justify-between transition-all">
+        <a href="./" class="font-display text-lg font-bold">[YourName]</a>
+        <div class="hidden sm:flex items-center gap-6">
+          <a href="about.html" class="hover:opacity-80">About</a>
+          <a href="projects.html" class="hover:opacity-80">Projects</a>
+          <a href="skills.html" class="hover:opacity-80">Skills</a>
+          <a href="contact.html" class="hover:opacity-80">Contact</a>
+        </div>
+        <button id="themeToggle" aria-label="Toggle theme" class="btn-secondary">Dark/Light</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="container-responsive min-h-[80vh] grid place-items-center">
+        <div class="text-center">
+          <p class="uppercase tracking-widest text-sm opacity-70">Full Stack · AI · Cybersecurity</p>
+          <h1 class="mt-4 font-display text-5xl sm:text-6xl font-extrabold">Hi, I'm <span class="underline decoration-2">Your Name</span></h1>
+          <p id="typewriter" class="mt-6 text-xl opacity-80">Building delightful, secure, intelligent experiences.</p>
+          <div class="mt-8 flex items-center justify-center gap-4">
+            <a href="#" class="btn-primary">View Resume</a>
+            <a href="/contact.html" class="btn-secondary">Contact Me</a>
+          </div>
+          <div class="mt-16 animate-bounce opacity-70">
+            <svg class="mx-auto" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <canvas id="bg-canvas" class="fixed inset-0 -z-10 opacity-25"></canvas>
+      </section>
+    </main>
+
+    <footer class="border-t border-black/5 dark:border-white/10 py-10">
+      <div class="container-responsive flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm opacity-70">Built with ♥ by Your Name</p>
+        <div class="flex items-center gap-4 opacity-80">
+          <a href="#" aria-label="GitHub" class="hover:opacity-60">GitHub</a>
+          <a href="#" aria-label="LinkedIn" class="hover:opacity-60">LinkedIn</a>
+          <a href="mailto:you@example.com" aria-label="Email" class="hover:opacity-60">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="src/site.js"></script>
+    <script type="module" src="src/main.js"></script>
+  </body>
+  </html>
